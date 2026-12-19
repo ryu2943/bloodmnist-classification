@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python-envs.terminal.autoActivationType": "command",
+    "code-runner.executorMap": {
+        "python": "\"$workspaceRoot/.venv/bin/python\" -u"
+    }
+}
